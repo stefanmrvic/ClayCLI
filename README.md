@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/claycli-chat.svg" alt="Example conversation with Claude Code" width="100%">
+  <img src="assets/claycli-demo.svg" alt="Example conversation with Claude Code" width="100%">
 </p>
 
 ## ✨ What you can do with it
@@ -34,13 +34,13 @@
 ## 🤖 How it works
 
 <p align="center">
-  <img src="assets/claycli-how-it-works.svg" alt="You talk to Claude Code, Claude Code runs clay.mjs, clay.mjs checks the safety locks and talks to Clay" width="100%">
+  <img src="assets/claycli-flow.svg" alt="You talk to Claude Code, Claude Code runs clay.mjs, clay.mjs checks the safety locks and talks to Clay" width="100%">
 </p>
 
 The Clay web app talks to Clay's servers with ordinary web requests. This tool sends those same requests from your computer, logged in as you. Claude Code reads the docs in this folder, so it knows which command to run for whatever you ask.
 
 <p align="center">
-  <img src="assets/claycli-qa.svg" alt="Example: Claude checks every row of a table before a push, finds the problems and fixes them" width="100%">
+  <img src="assets/claycli-check.svg" alt="Example: Claude checks every row of a table before a push, finds the problems and fixes them" width="100%">
 </p>
 
 ## ⚡ Set it up in 2 minutes
