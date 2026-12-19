@@ -15,7 +15,7 @@
 <circle class="blob b2" cx="120" cy="200" r="70" fill="#00d1b2" opacity="0.18"/>
 <circle class="blob b3" cx="620" cy="210" r="50" fill="#ff7ab6" opacity="0.18"/>
 <text x="60" y="112" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="20" fill="#8be9fd">$</text>
-<text x="322.4" y="112" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="800" font-size="64" fill="url(#tx)">ClayCLI</text><rect class="cur" x="322.5" y="67" width="13" height="45" fill="#c7b8ff"/>
+<text x="322.4" y="112" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="800" font-size="64" fill="url(#tx)">ClayCLI</text><rect class="cur" x="322.5" y="67" width="16" height="45" fill="#c7b8ff"/>
 <text x="62" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#e6e1ff">Work with Clay from your terminal. Or just ask Claude to do it.</text>
 <text x="62" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#a99fd6">no clicking · no dependencies · safety locks on by default</text>
 </svg>
