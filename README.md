@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/claycli-banner.svg" alt="ClayCLI" width="100%">
+  <img src="assets/claycli-header.svg" alt="ClayCLI" width="100%">
 </p>
 
 <p align="center">
@@ -13,6 +13,10 @@
 <p align="center">
   <b>Stop clicking around in Clay.</b><br>
   Tell Claude what you want in plain English, and it does it for you.
+</p>
+
+<p align="center">
+  <img src="assets/claycli-chat.svg" alt="Example conversation with Claude Code" width="100%">
 </p>
 
 ```bash
@@ -49,10 +53,6 @@ $ node clay.mjs locks
 </p>
 
 The Clay web app talks to Clay's servers with ordinary web requests. This tool sends those same requests from your computer, logged in as you. Claude Code reads the docs in this folder, so it knows which command to run for whatever you ask.
-
-<p align="center">
-  <img src="assets/claycli-chat-demo.svg" alt="Example conversation with Claude Code" width="100%">
-</p>
 
 ## ⚡ Set it up in 2 minutes
 
