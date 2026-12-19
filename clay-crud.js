@@ -1,5 +1,5 @@
 /**
- * clay-cli — ClayCRUD client
+ * clay-cli: ClayCRUD client
  * --------------------------
  * A thin REST client over Clay's INTERNAL frontend API (api.clay.com/v3),
  * authenticated by the logged-in session cookie (credentials: "include").
@@ -26,11 +26,11 @@
  * GOTCHAS (see SKILL.md):
  *  - Undocumented; Clay can change it. Auth = session cookie.
  *  - Row id OPTIONAL on create (server mints one) or pass your own r_… string.
- *  - PATCH /v3/tables/{t}/views/{v} (whole view) is a NO-OP — use the per-field sub-resource.
+ *  - PATCH /v3/tables/{t}/views/{v} (whole view) is a NO-OP. Use the per-field sub-resource.
  *  - Bulk UPDATE (PATCH /records {records:[…]}) chokes on large batches; to set values on
  *    many existing rows, delete+recreate with cells instead.
  *  - Big tables freeze the renderer; drive by id from a light page.
- *  - runColumn() (enrichment run trigger) is NOT captured yet — stub.
+ *  - runColumn() (enrichment run trigger) is NOT captured yet, so it's a stub.
  */
 (function () {
   "use strict";

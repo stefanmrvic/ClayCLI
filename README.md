@@ -1,4 +1,94 @@
-# Clay CLI
+<p align="center">
+  <img src="assets/banner.svg" alt="Clay CLI" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/node-18%2B-5fa04e?logo=node.js&logoColor=white" alt="Node 18+">
+  <img src="https://img.shields.io/badge/dependencies-zero-7c5cff" alt="Zero dependencies">
+  <img src="https://img.shields.io/badge/works%20with-Claude%20Code-d97757" alt="Works with Claude Code">
+  <img src="https://img.shields.io/badge/safety%20locks-on%20by%20default-2ea44f" alt="Safety locks on by default">
+  <img src="https://img.shields.io/badge/price-free-ff7ab6" alt="Free">
+</p>
+
+<p align="center">
+  <b>Stop clicking around in Clay.</b><br>
+  Tell Claude what you want in plain English, and it does it for you.
+</p>
+
+<p align="center">
+  <img src="assets/terminal-demo.svg" alt="Clay CLI in the terminal" width="100%">
+</p>
+
+## ✨ What you can do with it
+
+| | |
+|---|---|
+| 🧱 **Build and change tables** | Add, rename, move, hide or delete columns. Write prompts and formulas. |
+| 🚀 **Load leads in bulk** | Thousands of rows in seconds. |
+| 🔍 **Read every single row** | Even in huge tables that freeze your browser. |
+| ✅ **Check a table before you push it** | Count rows, find empty fields, catch problems before they hit a campaign. |
+| 📋 **Copy a table's setup** | Start a new table from one that already works, or duplicate it outright. |
+| 🎯 **Run columns on the rows you pick** | Test on 10 rows before you spend on thousands. |
+| 🏆 **Reuse your winners** | Duplicate the table behind your best campaign, load new leads into it, then tweak it for the new copy. This is how I use it 99% of the time. |
+
+## 🤖 How it works
+
+<p align="center">
+  <img src="assets/how-it-works.svg" alt="You talk to Claude Code, Claude Code runs clay.mjs, clay.mjs checks the safety locks and talks to Clay" width="100%">
+</p>
+
+The Clay web app talks to Clay's servers with ordinary web requests. This tool sends those same requests from your computer, logged in as you. Claude Code reads the docs in this folder, so it knows which command to run for whatever you ask.
+
+<p align="center">
+  <img src="assets/chat-demo.svg" alt="Example conversation with Claude Code" width="100%">
+</p>
+
+## ⚡ Set it up in 2 minutes
+
+1. Download this repo (green **Code** button, then **Download ZIP**) or clone it.
+2. Open Claude Code, or Codex, Cursor, or any AI that can run commands on your computer.
+3. Point it at the folder and paste this:
+
+```text
+Read the README and GUARDRAILS in this folder and set up the Clay CLI for me. Check that I have Node 18+, create the login file, then show me how to copy my Clay cookie into it myself. Don't ask me to paste the cookie in this chat. When I'm done, test the connection and keep the safety locks on.
+```
+
+That's it. The AI walks you through the rest. After that, just ask for what you want, like *"list all the columns in this table"* with your table link.
+
+> [!IMPORTANT]
+> Your Clay cookie works like a password. It stays on your computer, so never share it with anyone, not even a teammate. They should use their own.
+
+> [!NOTE]
+> Uploading this to the normal Claude or ChatGPT chat won't work properly. The tool needs to run on your computer.
+
+## 🔒 Safety locks
+
+The locks are **on by default**. While they're on, the tool blocks:
+
+- 💸 running columns (that's where credits get spent)
+- ⚙️ turning auto-run on
+- 🗑️ deleting anything
+
+Say *"turn the Clay CLI locks off"* when you're ready, and *"turn them back on"* when you're done.
+
+> [!WARNING]
+> The locks don't cover adding new sources like Find Companies, so check the cost before you add one. And please read [GUARDRAILS.md](GUARDRAILS.md) before you run anything paid. It covers the mistakes I made so you don't burn a pile of Clay credits like I did 🙃
+
+## 📚 Docs
+
+| File | What's in it |
+|---|---|
+| [COMMANDS.md](COMMANDS.md) | Every command, with a plain-English line on what it does |
+| [GUARDRAILS.md](GUARDRAILS.md) | How to keep credit spend under control, and where I tripped up |
+| [reference/endpoints.md](reference/endpoints.md) | Every Clay endpoint I know about, plus the weird stuff that'll catch you out |
+| [Full guide](#-full-guide) | The manual setup and everything else, below |
+
+> [!CAUTION]
+> This is a homemade tool, not an official Clay product. It uses Clay's internal API, which Clay can change at any time, so things may break. Use it at your own risk.
+
+---
+
+# 📖 Full guide
 
 Clay doesn't give us a proper API for building tables. Everything you can click in
 Clay, though, the web app does by sending ordinary web requests to Clay's own

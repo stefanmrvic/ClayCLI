@@ -1,4 +1,4 @@
-// clay.mjs — a small, dependency-free Node client for Clay's internal API.
+// clay.mjs: a small, dependency-free Node client for Clay's internal API.
 //
 // Auth is YOUR OWN Clay session cookie, kept in a local file that never leaves
 // your machine (see README.md, "Step 2"). Nothing in this file contains anyone's
@@ -140,7 +140,7 @@ export async function credits(workspaceId) {
   return { basic: c.basic, longExpiry: c.longExpiry, agentAllowance: c.agentAllowance, centsPerCredit: w.centsPerCredit };
 }
 
-// Run columns on specific rows. Pass recordIds (an array) — runs by viewId tend to
+// Run columns on specific rows. Pass recordIds (an array). Runs by viewId tend to
 // stall silently. forceRun:true re-runs cells that already have values (costs again).
 // THIS CAN SPEND CREDITS. Blocked unless CLAY_ALLOW_SPEND=1.
 export async function runColumn(tableId, fieldIds, { recordIds, viewId, forceRun = false } = {}) {
@@ -155,7 +155,7 @@ export async function runColumn(tableId, fieldIds, { recordIds, viewId, forceRun
 }
 
 // Read EVERY row of a table, reliably. Gets all ids first, then fetches in chunks
-// of 1,000. (Don't page with ?offset= — Clay ignores it and hands back page one forever.)
+// of 1,000. (Don't page with ?offset=. Clay ignores it and hands back page one forever.)
 export async function fetchAllRecords(tableId, { viewId } = {}) {
   const tb = (await api(`/tables/${tableId}`)).table;
   const V = viewId || (tb.views || []).find((v) => /all rows/i.test(v.name || ""))?.id || tb.firstViewId;
