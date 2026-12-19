@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/node-18%2B-5fa04e?logo=node.js&logoColor=white" alt="Node 18+">
-  <img src="https://img.shields.io/badge/dependencies-zero-7c5cff" alt="Zero dependencies">
+  <img src="https://img.shields.io/badge/dependencies-zero-ff8a3d" alt="Zero dependencies">
   <img src="https://img.shields.io/badge/works%20with-Claude%20Code-d97757" alt="Works with Claude Code">
   <img src="https://img.shields.io/badge/safety%20locks-on%20by%20default-2ea44f" alt="Safety locks on by default">
   <img src="https://img.shields.io/badge/price-free-ff7ab6" alt="Free">

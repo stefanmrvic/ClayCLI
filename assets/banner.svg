@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240">
 <defs>
  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-  <stop offset="0" stop-color="#0f0c29"/><stop offset="0.55" stop-color="#302b63"/><stop offset="1" stop-color="#24243e"/>
+  <stop offset="0" stop-color="#24140b"/><stop offset="0.55" stop-color="#63361b"/><stop offset="1" stop-color="#3e2414"/>
  </linearGradient>
- <linearGradient id="tx" x1="0" x2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c7b8ff"/></linearGradient>
+ <linearGradient id="tx" x1="0" x2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ffc49b"/></linearGradient>
 </defs>
 <style>
  .blob{animation:float 9s ease-in-out infinite} .b2{animation-delay:-3s} .b3{animation-delay:-6s}
@@ -11,11 +11,11 @@
  .cur{animation:blink 1.1s steps(1) infinite} @keyframes blink{50%{opacity:0}}
 </style>
 <rect width="900" height="240" rx="18" fill="url(#bg)"/>
-<circle class="blob" cx="760" cy="60" r="90" fill="#7c5cff" opacity="0.25"/>
-<circle class="blob b2" cx="120" cy="200" r="70" fill="#00d1b2" opacity="0.18"/>
+<circle class="blob" cx="760" cy="60" r="90" fill="#ff8a3d" opacity="0.25"/>
+<circle class="blob b2" cx="120" cy="200" r="70" fill="#ffb347" opacity="0.18"/>
 <circle class="blob b3" cx="620" cy="210" r="50" fill="#ff7ab6" opacity="0.18"/>
 <text x="60" y="112" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="20" fill="#8be9fd">$</text>
-<text x="88" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="800" font-size="64" fill="url(#tx)">Clay CLI<tspan class="cur" fill="#c7b8ff" font-weight="400"> ▌</tspan></text>
-<text x="62" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#e6e1ff">Work with Clay from your terminal. Or just ask Claude to do it.</text>
-<text x="62" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#a99fd6">no clicking · no dependencies · safety locks on by default</text>
+<text x="88" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="800" font-size="64" fill="url(#tx)">Clay CLI<tspan class="cur" fill="#ffc49b" font-weight="400"> ▌</tspan></text>
+<text x="62" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#fff0e3">Work with Clay from your terminal. Or just ask Claude to do it.</text>
+<text x="62" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#d9b39a">no clicking · no dependencies · safety locks on by default</text>
 </svg>
