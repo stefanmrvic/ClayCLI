@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/claycli-header.svg" alt="ClayCLI" width="100%">
+  <img src="assets/claycli-title.svg" alt="ClayCLI" width="100%">
 </p>
 
 <p align="center">
@@ -40,7 +40,7 @@
 The Clay web app talks to Clay's servers with ordinary web requests. This tool sends those same requests from your computer, logged in as you. Claude Code reads the docs in this folder, so it knows which command to run for whatever you ask.
 
 <p align="center">
-  <img src="assets/claycli-top-performer.svg" alt="Example: cloning a top performing table for a new audience and running it under a credit cap" width="100%">
+  <img src="assets/claycli-qa.svg" alt="Example: Claude checks every row of a table before a push, finds the problems and fixes them" width="100%">
 </p>
 
 ## ⚡ Set it up in 2 minutes
