@@ -19,21 +19,6 @@
   <img src="assets/claycli-chat.svg" alt="Example conversation with Claude Code" width="100%">
 </p>
 
-```bash
-$ node clay.mjs credits 12345
-{ "basic": 10000, "longExpiry": 1000, "centsPerCredit": 1 }
-
-$ node clay.mjs GET /tables/t_xyz/count
-{ "tableTotalRecordsCount": 40000 }
-
-$ node clay.mjs PATCH /tables/t_xyz/run '{"fieldIds":["f_abc"]}'
-ERR BLOCKED: this runs a column and can spend credits.
-    Do a 10-row test first, check credits before/after.
-
-$ node clay.mjs locks
-{ "locks": "on" }   # paid runs and deletes stay blocked
-```
-
 ## ✨ What you can do with it
 
 | | |
