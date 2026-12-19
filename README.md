@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/claycli-logo.svg" alt="ClayCLI" width="100%">
+  <img src="assets/claycli-banner-main.svg" alt="ClayCLI" width="100%">
 </p>
 
 <p align="center">
