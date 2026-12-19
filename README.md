@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg?v=2" alt="Clay CLI" width="100%">
+  <img src="assets/clay-cli-banner.svg" alt="Clay CLI" width="100%">
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/terminal-demo.svg?v=2" alt="Clay CLI in the terminal" width="100%">
+  <img src="assets/clay-cli-terminal-demo.svg" alt="Clay CLI in the terminal" width="100%">
 </p>
 
 ## ✨ What you can do with it
@@ -34,13 +34,13 @@
 ## 🤖 How it works
 
 <p align="center">
-  <img src="assets/how-it-works.svg?v=2" alt="You talk to Claude Code, Claude Code runs clay.mjs, clay.mjs checks the safety locks and talks to Clay" width="100%">
+  <img src="assets/clay-cli-how-it-works.svg" alt="You talk to Claude Code, Claude Code runs clay.mjs, clay.mjs checks the safety locks and talks to Clay" width="100%">
 </p>
 
 The Clay web app talks to Clay's servers with ordinary web requests. This tool sends those same requests from your computer, logged in as you. Claude Code reads the docs in this folder, so it knows which command to run for whatever you ask.
 
 <p align="center">
-  <img src="assets/chat-demo.svg?v=2" alt="Example conversation with Claude Code" width="100%">
+  <img src="assets/clay-cli-chat-demo.svg" alt="Example conversation with Claude Code" width="100%">
 </p>
 
 ## ⚡ Set it up in 2 minutes
