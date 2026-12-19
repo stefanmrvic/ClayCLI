@@ -39,6 +39,10 @@
 
 The Clay web app talks to Clay's servers with ordinary web requests. This tool sends those same requests from your computer, logged in as you. Claude Code reads the docs in this folder, so it knows which command to run for whatever you ask.
 
+<p align="center">
+  <img src="assets/claycli-top-performer.svg" alt="Example: cloning a top performing table for a new audience and running it under a credit cap" width="100%">
+</p>
+
 ## ⚡ Set it up in 2 minutes
 
 1. Download this repo (green **Code** button, then **Download ZIP**) or clone it.
