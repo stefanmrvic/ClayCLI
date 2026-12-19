@@ -1,0 +1,5 @@
+# Your login lives here. Never commit it, never share it.
+.clay-auth.json
+*.clay-auth.json
+!.clay-auth.example.json
+node_modules/
