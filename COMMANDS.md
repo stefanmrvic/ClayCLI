@@ -1,4 +1,4 @@
-# Clay CLI: command cheat sheet
+# ClayCLI: command cheat sheet
 
 Every command you'll need, in one place. Each one says what it does in plain words,
 then the exact command.

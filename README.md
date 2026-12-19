@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/clay-cli-banner.svg" alt="Clay CLI" width="100%">
+  <img src="assets/claycli-banner.svg" alt="ClayCLI" width="100%">
 </p>
 
 <p align="center">
@@ -15,9 +15,20 @@
   Tell Claude what you want in plain English, and it does it for you.
 </p>
 
-<p align="center">
-  <img src="assets/clay-cli-terminal-demo.svg" alt="Clay CLI in the terminal" width="100%">
-</p>
+```bash
+$ node clay.mjs credits 12345
+{ "basic": 10000, "longExpiry": 1000, "centsPerCredit": 1 }
+
+$ node clay.mjs GET /tables/t_xyz/count
+{ "tableTotalRecordsCount": 40000 }
+
+$ node clay.mjs PATCH /tables/t_xyz/run '{"fieldIds":["f_abc"]}'
+ERR BLOCKED: this runs a column and can spend credits.
+    Do a 10-row test first, check credits before/after.
+
+$ node clay.mjs locks
+{ "locks": "on" }   # paid runs and deletes stay blocked
+```
 
 ## ✨ What you can do with it
 
@@ -34,13 +45,13 @@
 ## 🤖 How it works
 
 <p align="center">
-  <img src="assets/clay-cli-how-it-works.svg" alt="You talk to Claude Code, Claude Code runs clay.mjs, clay.mjs checks the safety locks and talks to Clay" width="100%">
+  <img src="assets/claycli-how-it-works.svg" alt="You talk to Claude Code, Claude Code runs clay.mjs, clay.mjs checks the safety locks and talks to Clay" width="100%">
 </p>
 
 The Clay web app talks to Clay's servers with ordinary web requests. This tool sends those same requests from your computer, logged in as you. Claude Code reads the docs in this folder, so it knows which command to run for whatever you ask.
 
 <p align="center">
-  <img src="assets/clay-cli-chat-demo.svg" alt="Example conversation with Claude Code" width="100%">
+  <img src="assets/claycli-chat-demo.svg" alt="Example conversation with Claude Code" width="100%">
 </p>
 
 ## ⚡ Set it up in 2 minutes
@@ -50,7 +61,7 @@ The Clay web app talks to Clay's servers with ordinary web requests. This tool s
 3. Point it at the folder and paste this:
 
 ```text
-Read the README and GUARDRAILS in this folder and set up the Clay CLI for me. Check that I have Node 18+, create the login file, then show me how to copy my Clay cookie into it myself. Don't ask me to paste the cookie in this chat. When I'm done, test the connection and keep the safety locks on.
+Read the README and GUARDRAILS in this folder and set up the ClayCLI for me. Check that I have Node 18+, create the login file, then show me how to copy my Clay cookie into it myself. Don't ask me to paste the cookie in this chat. When I'm done, test the connection and keep the safety locks on.
 ```
 
 That's it. The AI walks you through the rest. After that, just ask for what you want, like *"list all the columns in this table"* with your table link.
@@ -69,7 +80,7 @@ The locks are **on by default**. While they're on, the tool blocks:
 - ⚙️ turning auto-run on
 - 🗑️ deleting anything
 
-Say *"turn the Clay CLI locks off"* when you're ready, and *"turn them back on"* when you're done.
+Say *"turn the ClayCLI locks off"* when you're ready, and *"turn them back on"* when you're done.
 
 > [!WARNING]
 > The locks don't cover adding new sources like Find Companies, so check the cost before you add one. And please read [GUARDRAILS.md](GUARDRAILS.md) before you run anything paid. It covers the mistakes I made so you don't burn a pile of Clay credits like I did 🙃
@@ -335,7 +346,7 @@ node clay.mjs locks
 The last one just tells you whether they're on or off right now.
 
 If you're using Claude Code, you don't need to remember any of this. Just tell it
-"turn the Clay CLI locks off" (or "on"), and it runs the command for you.
+"turn the ClayCLI locks off" (or "on"), and it runs the command for you.
 
 With the locks off, nothing stops a paid run or a delete except you, so the habits in
 GUARDRAILS.md matter even more.

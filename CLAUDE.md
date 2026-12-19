@@ -1,6 +1,6 @@
-# Clay CLI: notes for Claude
+# ClayCLI: notes for Claude
 
-This folder is the Clay CLI. `clay.mjs` talks to Clay's internal API using the
+This folder is the ClayCLI. `clay.mjs` talks to Clay's internal API using the
 user's own session cookie in `~/.clay-auth.json`. Read README.md for usage, COMMANDS.md for the exact command for each task, and
 GUARDRAILS.md before running anything that costs credits. When the user asks for
 something in plain English, find the matching command in COMMANDS.md and run it.

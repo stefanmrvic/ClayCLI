@@ -1,6 +1,6 @@
 # Guardrails: how to keep credit spend under control
 
-The Clay CLI is fast. That's the point of it, and it's also the danger. In the
+The ClayCLI is fast. That's the point of it, and it's also the danger. In the
 Clay UI there's usually a moment where you look at a number before you click Run.
 From a terminal, or with Claude driving, that moment disappears. A one-line command
 can kick off 40,000 paid lookups before you've finished your coffee.
@@ -55,7 +55,7 @@ should be enough to stop a bad run on its own:
 | Any `DELETE` | `CLAY_ALLOW_DELETE=1` | same |
 
 Turning them off is your call, and it's easy: run `node clay.mjs locks off`, or just
-tell Claude "turn the Clay CLI locks off". `node clay.mjs locks on` (or "turn them
+tell Claude "turn the ClayCLI locks off". `node clay.mjs locks on` (or "turn them
 back on") restores them. My advice is to leave them on and unlock single commands
 while you're new to it, and to switch them back on when you're done with a session
 of deliberate paid work.
@@ -121,7 +121,7 @@ CLAY SAFETY RULES (always apply)
 7. If you can't read the balance, don't spend.
 8. After creating or cloning any table, turn auto-run OFF before loading rows.
 9. Export before deleting anything.
-10. If I say "turn the Clay CLI locks off" (or on), run: node clay.mjs locks off
+10. If I say "turn the ClayCLI locks off" (or on), run: node clay.mjs locks off
     (or: node clay.mjs locks on). Rules 2 to 7 still apply with the locks off.
 ```
 
